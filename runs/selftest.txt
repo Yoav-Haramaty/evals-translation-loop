@@ -1,0 +1,7 @@
+Downloading rapidfuzz (1.6MiB)
+ Downloaded rapidfuzz
+Installed 49 packages in 20.29s
+pair         levenshtein   cosine  cos_dist
+ORIG vs R1          0.73     0.98      0.02
+ORIG vs R3          0.76     0.68      0.32
+paradox reproduced: True

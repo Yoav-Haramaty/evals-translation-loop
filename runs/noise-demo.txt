@@ -1,0 +1,15 @@
+$ uv run noise.py texts/t4.txt --type char --level 0.2 --seed 42
+Noa aBr and Eitzb Rno foundde the Harbour Mwmory aboatrh ob 12 aMy 1998. Thir firat experijent testd 64 okunteers, who studeid s list or 30 wod amd eepaeted ig the next moinng. aPticipnas who slept remembered 42% moe qodrs thn rhies wyo steyd awake. Bar never claije that sleep aloen eplians memory, and Ron did not aree to publish the ersulgs bfeore ghey were erpeatf. The sevnd expetimeng, in 2001, icnuded 150 ovluntders ahd cnfrimed the rogiinal funding.
+
+$ uv run noise.py texts/t4.txt --type char --level 0.4 --seed 42
+oNz Gar and Eith Rno foundw ghe Hraboj Mnory aboarlrt om 12 Nay 1998. Tyir firts exlremiet gesetd 64 ovpunters, who stueid s list o 30 owsa ad fpedated ir ghe next mrobug. Otricipngs sho slept rmeebmred 42% mote oeds thzn e wo sathee awake. Va enver claies thqy slerp sloe ezpians neomyr, and Eon dud nt are to publish tjw esulys od htey were erpeatde. The exns exepirmetn, in 2001, indudes 150 ovluneesr qnd ocbfirmdd gjd ofgiihao ifdnint.
+
+$ uv run noise.py texts/t4.txt --type word --level 0.2 --seed 42
+Noa Bar and volcano carpet founded the Harbour Memory Laboratory on penguin May ladder. teapot first experiment bicycle 64 volunteers, who studied a list of 30 words volcano sandwich carpet the pumpkin morning. Participants who teapot remembered 42% more words than those who stayed awake. Bar never claimed that sleep alone explains memory, and pumpkin did not agree to publish the results before they were repeated. The cactus experiment, banana umbrella, included 150 volunteers and confirmed the ladder finding.
+
+$ uv run noise.py texts/t4.txt --type word --level 0.4 --seed 42
+sandwich Bar and carpet trumpet founded the Harbour Memory Laboratory iceberg iceberg iceberg cactus. pumpkin first experiment carpet 64 volunteers, who studied a list of 30 volcano spaceship volcano bicycle the umbrella morning. Participants trumpet ladder remembered sandwich% more words than teapot who stayed pirate. violin never claimed cactus sleep alone violin memory, and cactus did not agree ladder publish the results before they were repeated. The teapot experiment, violin ladder, included 150 pirate spaceship confirmed cactus trumpet violin.
+
+seed 42 sha256: ff70c1844c120a02
+seed 42 sha256: ff70c1844c120a02
+seed 7 sha256: 4e4e388604f4d307

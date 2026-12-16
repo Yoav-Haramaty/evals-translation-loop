@@ -1,0 +1,102 @@
+Installed 49 packages in 10.47s
+[ 1/20] t1 none 0.0  cos 0.95  judge 4  OK
+  retry 1/3 in 6s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+[ 2/20] t1 char 0.4  cos 0.81  judge 2  FAIL
+[ 3/20] t1 word 0.2  cos 0.67  judge 1  FAIL
+[ 4/20] t1 char 0.2  cos 0.96  judge 4  OK
+  retry 2/3 in 12s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+[ 5/20] t2 none 0.0  cos 0.94  judge 4  OK
+[ 6/20] t2 char 0.2  cos 0.94  judge 2  FAIL
+  retry 3/3 in 21s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+  retry 1/3 in 7s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+[ 7/20] t2 char 0.4  cos 0.83  judge 1  FAIL
+  retry 2/3 in 12s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+[ 8/20] t2 word 0.2  cos 0.63  judge 1  FAIL
+[ 9/20] t3 none 0.0  cos 0.88  judge 4  OK
+  retry 1/3 in 7s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+  retry 2/3 in 11s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+  retry 1/3 in 6s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+  retry 3/3 in 22s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+  retry 2/3 in 12s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+  retry 3/3 in 20s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+  retry 1/3 in 7s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+  retry 2/3 in 10s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+  retry 3/3 in 23s: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthr
+Traceback (most recent call last):
+  File "run_loop.py", line 126, in <module>
+    main()
+  File "run_loop.py", line 106, in main
+    rec = future.result()
+          ^^^^^^^^^^^^^^^
+  File "~\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "~\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "~\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "run_loop.py", line 60, in run_one
+    steps[lang] = call_agent(current, prompt, "haiku")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "claude_cli.py", line 64, in call_agent
+    reply = call_once(text, system_prompt, model)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "claude_cli.py", line 44, in call_once
+    raise RuntimeError(f"claude error: {str(data.get('result'))[:300]}")
+RuntimeError: claude error: API Error: Haiku 5.5 can't help with this. Start a new session to continue.
+
+Learn more: https://www.anthropic.com/legal/aup
+
+Details: `[bio]`
+
+Request ID: req_011Ci5MTiAbgwK1nBWprdrXt
+
+Message ID: msg_011Ci5MTiE5CFD8spCfqhSBz
+--- resumed after the safety-filter stop (9 loops kept) ---
+  retry 1/3 in 6s: refused by the safety filter, trying once more
+  retry 1/3 in 7s: refused by the safety filter, trying once more
+[10/20] t2 word 0.4  cos 0.07  judge 1  FAIL
+[11/20] t3 char 0.2  cos 0.83  judge 3  OK
+  retry 1/3 in 7s: refused by the safety filter, trying once more
+[12/20] t3 char 0.4  cos 0.71  judge 2  FAIL
+[13/20] t3 word 0.4  cos 0.07  judge 1  FAIL
+[14/20] t1 word 0.4  cos 0.91  judge 3  OK
+[15/20] t4 none 0.0  cos 0.68  judge 2  FAIL
+[16/20] t3 word 0.2  cos 0.83  judge 1  FAIL
+  retry 1/3 in 8s: refused by the safety filter, trying once more
+[17/20] t4 char 0.2  cos 0.96  judge 2  FAIL
+[18/20] t4 char 0.4  cos 0.76  judge 1  FAIL
+[19/20] t4 word 0.2  cos 0.76  judge 1  FAIL
+  retry 1/3 in 6s: refused by the safety filter, trying once more
+[20/20] t4 word 0.4  cos 0.57  judge 1  FAIL
+saved results\A.csv, runs\log-A.jsonl
+80 calls, 97,348 tokens in, 43,496 out, $0.20, 134s

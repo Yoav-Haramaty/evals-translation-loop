@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "levenshtein_sim": 0.7595,
+    "cosine_sim": 0.6845,
+    "cosine_dist": 0.3155
+  },
+  "verdict": {
+    "score": 1,
+    "meaning_preserved": false,
+    "names_ok": false,
+    "numbers_ok": true,
+    "negation_ok": false,
+    "invented": true,
+    "cosine_sim": 0.6845,
+    "levenshtein_sim": 0.7595,
+    "reason": "Negation lost: 'did not approve' became 'approved', 'because' became 'although' reversing the causal logic, and 'Cohen' changed to 'Kahn'; 2025 preserved."
+  },
+  "usage": {
+    "refused": false,
+    "model": "claude-sonnet-5-5",
+    "input_tokens": 1263,
+    "output_tokens": 153,
+    "cost_usd": 0.0065780000000000005,
+    "seconds": 5.98,
+    "attempts": 1
+  }
+}

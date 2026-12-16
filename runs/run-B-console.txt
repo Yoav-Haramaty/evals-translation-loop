@@ -1,0 +1,28 @@
+[ 1/20] t1 none 0.0  cos 0.93  judge 3  OK
+  retry 1/3 in 6s: refused by the safety filter, trying once more
+[ 2/20] t1 char 0.2  cos 0.94  judge 4  OK
+[ 3/20] t1 char 0.4  cos 0.93  judge 2  FAIL
+[ 4/20] t1 word 0.2  cos 0.71  judge 1  FAIL
+[ 5/20] t2 none 0.0  cos 0.95  judge 4  OK
+  retry 1/3 in 6s: refused by the safety filter, trying once more
+[ 6/20] t2 char 0.2  cos 0.93  judge 2  OK
+[ 7/20] t2 char 0.4  cos 0.93  judge 3  OK
+  retry 1/3 in 7s: refused by the safety filter, trying once more
+  retry 1/3 in 6s: refused by the safety filter, trying once more
+[ 8/20] t2 word 0.2  cos 0.62  judge 1  FAIL
+[ 9/20] t3 none 0.0  cos 0.83  judge 4  OK
+[10/20] t1 word 0.4  cos 0.05  judge 1  FAIL
+[11/20] t2 word 0.4  cos 0.83  judge 2  FAIL
+[12/20] t3 char 0.2  cos 0.84  judge 3  OK
+  retry 1/3 in 6s: refused by the safety filter, trying once more
+[13/20] t3 char 0.4  cos 0.87  judge 2  FAIL
+[14/20] t3 word 0.2  cos 0.83  judge 1  FAIL
+[15/20] t4 none 0.0  cos 1.00  judge 5  OK
+[16/20] t4 char 0.2  cos 0.97  judge 2  FAIL
+[17/20] t3 word 0.4  cos 0.58  judge 1  FAIL
+[18/20] t4 word 0.2  cos 0.70  judge 1  FAIL
+  retry 1/3 in 5s: refused by the safety filter, trying once more
+[19/20] t4 char 0.4  cos 0.74  judge 1  FAIL
+[20/20] t4 word 0.4  cos 0.02  judge 1  FAIL
+saved results\B.csv, runs\log-B.jsonl
+80 calls, 109,332 tokens in, 65,534 out, $0.20, 236s
