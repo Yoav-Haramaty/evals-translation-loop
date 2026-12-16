@@ -15,6 +15,8 @@
 
 <div dir="rtl">
 
+📋 **מסמך הדרישות:** [`PRD.md`](PRD.md) (מטרה, דרישות, תנאי קבלה וסטטוס) · 📝 **הרפלקציה:** [`evals.md`](evals.md)
+
 ## שלוש התוצאות
 
 | | תוצאה | קובץ |
@@ -162,6 +164,7 @@ plot.py · make_sheet.py · label_proxy.py · confusion.py · ab_test.py · audi
 runs/     t1-loop.md (+ transcripts) · log-A.jsonl · log-B.jsonl · console logs · selftest · judge-test
 results/  A.csv · B.csv · noise-A.png · noise-B.png · human.csv · confusion.md/.png · ab.md · audit.md
 screenshots/      PNGs rendered verbatim from the console logs (make_screenshots.py)
+PRD.md            goal, requirements, acceptance criteria, status
 evals.md          the one-page reflection
 ```
 
