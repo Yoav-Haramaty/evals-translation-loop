@@ -68,10 +68,11 @@ def main() -> None:
              "score": scores[r["id"]]["judge_score"],
              "cos": float(scores[r["id"]]["cosine_sim"])} for r in sheet]
     source = ", ".join(sorted({r["labeler"] or "human" for r in sheet}))
+    basis = ", ".join(sorted({r.get("basis") or "not stated" for r in sheet}))
     tables = {JUDGE: matrix([(r["kept"], r["judge"]) for r in rows]),
               COSINE: matrix([(r["kept"], r["cos"] >= THRESHOLD) for r in rows])}
     lines = ["# Confusion matrices (positive = meaning kept)", "",
-             f"Reference labels: **{source}**, {len(rows)} rows, blind (no score shown).", "",
+             f"Reference labels: **{source}**, {len(rows)} rows. Basis: {basis}.", "",
              "| | TP | FP | FN | TN | acc | prec | rec |", "|---|---|---|---|---|---|---|---|"]
     for name, m in tables.items():
         lines.append(f"| {name} | {m['TP']} | {m['FP']} | {m['FN']} | {m['TN']} "

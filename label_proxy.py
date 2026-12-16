@@ -1,4 +1,4 @@
-"""Provisional blind labels for results/human.csv, made by a separate model, NOT by a human.
+"""First-pass blind labels for results/human.csv, made by a separate model, NOT by a human.
 
 Usage: python label_proxy.py  (fills only empty human_kept cells; labeler = "claude-opus proxy")
 The labeler sees only ORIGINAL and FINAL: no score, no judge, no noise level.

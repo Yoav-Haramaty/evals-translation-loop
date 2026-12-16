@@ -1,6 +1,6 @@
 # Confusion matrices (positive = meaning kept)
 
-Reference labels: **claude-opus proxy (not a human)**, 10 rows, blind (no score shown).
+Reference labels: **Yoav Haramaty (human)**, 10 rows. Basis: list of differences + a model's recommendation; not blind.
 
 | | TP | FP | FN | TN | acc | prec | rec |
 |---|---|---|---|---|---|---|---|
